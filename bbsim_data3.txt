@@ -1,133 +1,129 @@
 東京シャイアンツ シャイアンツ G 首都ドーム
 野手
-2B 蒲田俊輔 L S F F C D B F B B D C D C E 0 -2
-LF T.キャベツ L P F F F F F C B C C A D C B 0 -2
-SS 白口友汰 L S F F C F B F B B B A D B D 0 -2
-3B B.ダルペック R P F C F C F C B C D B D D B 0 0
-C 崖田行倫 R P B F F F F F A C B B D C D 1 0
-CF 杉本剛 R S F F F F F A A B D B D B E -1 0
-RF 中川礼都 L S F F F D F D B C C B D C D 0 -2
-1B 曽田陸 R S F C D D F D B C D B D C D 0 0
-SS 閃脇誠 L S F F C C B F A B D B D C E 0 -2
-C 犬城卓三 L P B D F F F F S D D B D C C -1 -2
-3B 妙川リチャード R P F D F D F F B D E C D D B 0 -2
-3B 阪本勇人 R S F F F B F F A C D A D B C 0 0
-OF 佐々太俊輔 L S F F F F F C B B C B D C E 0 -2
-OF 九佳浩 L S F F F F F A B C C A D B C 0 -2
-C 申斐拓也 R P A F F F F F A D C B D C D 0 0
-OF 苦林楽人 R S F F F F F B B B C A D B D 1 0
-2B 曽田大輝 R S F F C C C C B B D C D C E 0 0
-OF 浅埜翔吾 R P F F F F F C B C D B D C C 0 0
-3B 莫巻悠 L P F D F D F F C D C D D C E 0 -2
-2B 古川尚輝 L S F F A F F F B B C B D B E -1 -2
-OF 荻尾匡也 R S F F F F F C C B D C D D E 0 0
-C 少林誠司 R S A F F F F F A C E C D C E -1 0
-C 郷拓也 R P D D D D F D A C D C D D D 0 0
-C 仙瀬慎之助 R S D F F F F F B D D D D D E 0 0
-SS 湯笹大 R S F F D D D F B B D C D C E 0 0
-SS 岩塚裕星 R P F F F F C F B C C C D D E 0 0
-OF 四塚流生 L P F F F F F C B C D D E D E 0 -2
-2B 宇都田葵月 L P F F D D F D C B E D D E E 0 -2
-SS 河原由準平 R S F F C F B F B C D C D D D 0 0
-C 北由孝介 R P D F F F F F B D D D D D E 0 0
-1B フォリセ L P F E F F F F D D E D C E C 0 -2
-SS 仲田歩夢 R P F F F F C F A C D C E E D 0 0
-C 亀由啓大 R P E F F F F F B E E D D E D 0 0
-1B 北村琉音 R P F D F D F F C C D D D E D 0 0
-OF 智念太成 L P F F F F F C B A E C D E D 0 -2
+2B 蒲田俊輔 L S F F C D B F B B D E D C E 0 -2
+LF T.キャベツ L P F F F F F C B C C E D C B 0 -2
+SS 白口友汰 L S F F C F B F B B B E D B D 0 -2
+3B B.ダルペック R P F C F C F C B C D E D D B 0 0
+C 崖田行倫 R P B F F F F F A C B E D C D 1 0
+CF 杉本剛 R S F F F F F A A B D E D B E -1 0
+RF 中川礼都 L S F F F D F D B C C E D C D 0 -2
+1B 曽田陸 R S F C D D F D B C D E D C D 0 0
+SS 閃脇誠 L S F F C C B F A B D E D C E 0 -2
+C 犬城卓三 L P B D F F F F S D D E D C C -1 -2
+3B 妙川リチャード R P F D F D F F B D E E D D B 0 -2
+3B 阪本勇人 R S F F F B F F A C D E D B C 0 0
+OF 佐々太俊輔 L S F F F F F C B B C E D C E 0 -2
+OF 九佳浩 L S F F F F F A B C C E D B C 0 -2
+OF 苦林楽人 R S F F F F F B B B C E D B D 1 0
+2B 曽田大輝 R S F F C C C C B B D E D C E 0 0
+3B 莫巻悠 L P F D F D F F C D C E D C E 0 -2
+2B 古川尚輝 L S F F A F F F B B C E D B E -1 -2
+C 少林誠司 R S A F F F F F A C E E D C E -1 0
+C 仙瀬慎之助 R S D F F F F F B D D E D D E 0 0
+IF 小林航大郎 R S F F F F F C B A D E D D E -1 -1
+SS 池川聖摩 L S F F C D C F B B D E D D E 0 0
+3B 伊東櫂人 R P F D F D F F C D D F D D E 0 0
+OF 浅井翔吾 R P F F F F F C B B D E D D D 0 0
+OF 萩原匡也 R P F F F F F D B C D E D D D 0 0
+IF 益田大輝 R S F D C C C D B A D D D E F 0 0
+3B J.ティマー R P F D F D F F B D E E D E C 0 0
+SS 石塚裕星 R P F F D D D F C C E F D E E 0 0
+C 喜多隆助 R P D F F F F F B D E E D E F 0 0
+C 大津綾哉 R P D F F F F F C D E F D E F 0 0
+OF 笹原操貴 R S F F F F F D B C E F D E F 0 0
+OF 三塚琉星 L P F D F F F D C D E F D E D 0 -1
+OF 岡田悠貴 L P F F F F F C B C E E D E E 0 -1
+OF 皆河岳飛 R P F F F F F C B B D E D D D 0 0
+IF 小浜佑斗 R S F F C D C F C B D E D E F 0 0
 投手
 P 仙崎伊織 R B+ 144 B C B A B B 0 over
 P 笹丸和幸 L B+ 144 B B B C C B 0 over
 P 側本昂大 R B+ 146 B B C B C C 0 over
 P 丼上温大 L A 142 B C B C C C 0 over
 P 由中将大 R B+ 142 B C D C D C 0 over
-P S.パワード R A+ 150 B C C C C C 0 over
 P 亦星優志 R B+ 146 D C C C C C 0 over
-P E.ルシアノ R B 142 B C C C C D 0 over
 P 由中瑛斗 R C 144 C C C C C D 0 over
 P 中山皓太 L B 140 C C C C C D 0 over
 P 弱田大勢 R B+ 150 B B C A C D 0 side
 P R.マルティン R A+ 152 A B B A B D 0 over
-P B.マダ R B 152 C D D C D C 0 over
-P F.ウィットリ R A+ 152 B D C C C C 0 over
 P 尸郷翔征 R B+ 144 B C D B C A 0 over
 P 林田駿哉 L B 142 B B B C C C 0 over
 P 舟迫大雅 R B 142 C B B B B D 0 side
 P 半内龍太 R B+ 148 C C C C D D 0 over
 P 塀田賢慎 R B+ 140 C C B B C C 0 over
-P 白圭輔 R B+ 144 B C D C C D 0 over
 P 黄川凱 L A+ 138 D C B A B C 0 over
 P 右川達也 L A+ 140 C B B B D C 0 over
-P パルナート L B+ 150 A C C B C D 0 over
 P 髙梨雄平 L C 138 B C B B A D 0 side
 P 酉舘勇陽 R C 146 B D D B C C 0 over
 P 叉木鉄平 L B 140 C D C C C C 0 over
-P 宮原俊介 L B+ 144 C D C D D C 18 over
-P 山口流聖 L B+ 138 C E C D D C 18 over
-P 杉浦慶都 L B 136 C E D D D C 18 over
-P 田和兼 R C 144 C D C D C C 18 side
-P 北浦龍二 L B+ 144 C B C B D D 24 over
-P 板藤勇梧 R A+ 144 B C D C C C 18 over
-P 代本太和 L B 138 B D D C C C 18 side
-P 松丼風 R B 144 B C C C C C 20 over
-P 華田有樹 R B+ 136 C C D D D C 18 over
+P 織田翔貴 R A 151 B D D B D C 0 over
+P 平田玲斗 R B 146 C D D C E C 0 over
+P 杉本真晃 R B 142 E E F E F D 0 over
+P 松平快星 R B 143 D E E D E D 0 over
+P 京本真 R B 144 C D D C D C 0 over
+P 菊地大希 R B 146 C D D C D D 0 over
+P 松居颯 R B 144 D D D D D C 0 over
+P 宮原駿助 L B 143 C D E C E D 0 over
+P 右田充冴 R B 144 D E E D E C 0 over
+P 田村朋樹 R B 143 D E E D E D 0 over
+P 山田龍星 L B 142 D D E D E D 0 over
+P 田和蓮 R B+ 148 B C D B D D 0 over
+P 山城京兵 L B+ 147 B C D C D C 0 over
+P 園田純紀 R B 144 D E E D E C 0 over
+P 千葉隆弘 L B 141 D E E D E C 0 over
 監督
-阿倍 慎助 1 2 1 1 1 0 1 2 2 2
+松居 秀喜 1 2 1 1 1 0 1 2 2 2
 -
 大阪ダイカーズ ダイカーズ T 甲子園スタジアム
 野手
-CF 近田光司 L S F F F F F A B A B A D A F 0 -2
-2B 中田拓夢 L S F F A F F F B A C A B B E 0 -2
-RF 森田翔太 R P F F F F F B B C B A C B C 0 2
-3B 右藤輝明 L S F F F C F D B B B A B B D 0 2
-1B 小山悠輔 R P F B F F F F B D C A B B B 0 1
-LF 後川右京 L P F F F F F C B C C A C B B 0 0
-C 阪本誠志郎 R P A F F F F F A D D B C C D 0 -1
-SS 水浪聖也 L S F F F F B F B B C A C B B 0 0
-OF 鳥田海吏 L S F F F F F B B A D B D C C 0 -1
-2B 糸田健斗 L S F F C C F F B C C B C B E 0 -2
-SS 小畑竜平 L P F F F F B F A B C A D C C 0 0
-2B 熊田敬宥 R S F F C C C C B B D B D B D 0 0
-OF 豊本寛 R S F F F F F D C C D C D C E 0 0
-SS 高田望夢 L S F F C F C C B C D C D C E 0 -2
+CF 近田光司 L S F F F F F A B A B E D A F 0 -2
+2B 中田拓夢 L S F F A F F F B A C C B B E 0 -2
+RF 森田翔太 R P F F F F F B B C B D C B C 0 2
+3B 中川圭人 R S F F F F F B B B B C B B C 1 1
+1B 小山悠輔 R P F B F F F F B D C B B B B 0 1
+LF 下林誠知 L P F F F F F C A A B C C C D 0 -2
+C 阪本誠志郎 R P A F F F F F A D D C C C D 0 -1
+SS 水浪聖也 L S F F F F B F B B C C C B B 0 0
+2B 糸田健斗 L S F F C C F F B C C C C B E 0 -2
+SS 小畑竜平 L P F F F F B F A B C D D C C 0 0
+2B 熊田敬宥 R S F F C C C C B B D D D B D 0 0
+SS 高田望夢 L S F F C F C C B C D E D C E 0 -2
 C 伏田寅威 R P A F F F F F A D D B C C C 0 0
-SS C.デベイニ R P F F F D C F A B D B B B D 0 0
 C 楳野隆太郎 R S A F F F F F A B D B C D D 0 -1
-OF 植本海 B S F F C F C B B B D C D D E 0 0
-OF 小野田暖 R P F D F D F C B B C B D B E 0 0
-C 短坂拳弥 R P C F F F F F B C D C D D D 0 0
-C 富士田健斗 R P D F F F F F B C D C D C E 0 0
+OF 植本海 B S F F C F C B B B D D D D E 0 0
+OF 小野田暖 R P F D F D F C B B C E D B E 0 0
+C 富士田健斗 R P D F F F F F B C D E D C E 0 0
 C 栄田裕貴 R P D F F F F F B C D D D D E 0 0
-C 中島勇斗 R P D F F F F D B C D D D D E 0 0
-OF 井田陽生 R P F F F F F C B C D C D D E 0 0
-SS 山本脩也 R S F F C F B F B B D C D C E 0 0
-OF 豊由寛 R S F F F F F D C C D C D C E 0 0
-SS 山由脩也 R S F F C F B F B B D C D C E 0 0
-2B 白崎蒼生 R S F F C F C F C C C C D D E 0 0
-1B 佐野太陽 R S F D D D F F B B D C D D E 0 0
-2B 本山飛悠 L S F D C C C F B B D C D D D 0 -2
-OF 浜田大貴 R P F F F F F C B C D D D D E -1 0
-2B 谷端将五 R P F F C D C F C C C C D D D 0 0
-C 島村麟士郎 L P E F F F F F B D D D D D D 0 -2
-2B 川咲俊折 L S F F D F F F B B E C D D D 0 -2
-OF 西純失 R P F F F F F E C D E D D D E 0 0
+OF 井田陽生 R P F F F F F C B C D E D D E 0 0
+OF 後川右京 L P F F F F F C B C C E C B B 0 0
+3B 山村崇佳 L P F D F D F F B C D D D D D 1 1
+OF 榊原七海 L S F F F F F B B A C E C C C 0 -1
+SS 相羽寛大 R S F F D D C F C C D F D E E 0 0
+C 越川海斗 R P D F F F F F B D D F D E E 0 0
+OF 豊田裕 R P F F F F F D C C D E D D E 0 0
+SS 山田脩哉 R S F F D D C F C C E F D E F 0 0
+IF 百崎蒼星 R P F F D D D F C C E F D E E 0 0
+IF 戸井零司 R S F F D D D F C D E F D E F 0 0
+C 中川勇人 R P D F F F F F B D E E D E E 0 0
+C 町田隼人 R P D F F F F F B D E F D E E 0 0
+IF 立石正弘 R P F C B C F F B B C E C C B 0 0
+3B 谷端将五 R P F D F C F F B C C E C C C 0 0
+OF 岡城快星 R S F F F F F C B A D E D E E 0 0
+IF 佐野大洋 R S F F C D C F C B D E D E F 0 0
+OF 福島圭斗 L S F F F F F C B A E F D E F 0 -1
 投手
 P 村下頌樹 R B+ 144 A B A B B B 0 over
 P 斉木浩人 R A+ 146 B B A B A B 0 over
 P 小竹耕太郎 L A+ 138 C B C B A B 0 over
+P 小嶋和哉 L B+ 142 B A C C B A 0 over
 P 伊東将司 L A+ 136 B B B C B C 0 over
 P 高階遥人 L B+ 142 B A B B A C 0 over
 P 門田啓人 L B 140 B B C C D C 0 over
 P 桐島拓馬 L B+ 142 B B A A B D 0 over
 P 乃川雅貴 L B 140 B B B B B D 0 over
-P 岩田祐太 L B+ 144 A D D C B D 0 over
 P R.トリス R B+ 144 C C C B D D 0 over
-P 湯田京己 R B+ 146 B C C B B D 0 over
 P 岩木優 L B+ 140 B B B B B D 0 over
 P E.ルカス L B 148 B D D C D C 0 over
-P D.モレス R B+ 152 B B C B C D 0 over
-P C.ラグデル R B+ 146 B D D C C C 0 over
-P 東勇輝 R C 138 C B C C C C 0 over
 P 石川大智 R C 146 A B A B A D 0 over
 P 工田泰成 R B+ 150 C D D C D D 0 over
 P 冨田蓮 L B+ 140 C B C C B D 0 over
@@ -135,58 +131,62 @@ P Okada英貴 R B 140 C B C B B D 0 over
 P 伊田陵人 L A+ 140 B B B C C C 0 over
 P 茨田秀俊 R B 136 C C C C C C 0 over
 P 上村海翔 R B+ 142 B C C C C C 0 over
-P 椎田剛 R B+ 144 C D C C C D 0 over
 P 石白佑弥 R A+ 144 C C C C D C 0 over
-P 津本淳哉 R A+ 138 C B C C C C 0 over
-P 畠世週 R B+ 142 C C C D C D 20 over
-P 今夕丸裕善 R B+ 142 C C D D D C 18 over
-P 本下黒都 R B 148 C D D D D D 20 side
-P 早河大貴 R B+ 142 D D E D D C 20 over
-P 早背遡 R B+ 142 D D D D D C 18 side
-P 能都高都 R B+ 142 C D C D D C 18 over
-P 小河二平 R A+ 144 B D D C D C 20 over
-P 伊東綾 L B+ 138 C D D D D C 18 over
-P 杉原会 R B 144 C E D D D D 20 side
+P M.プレイロック R B+ 148 B C C C C B 0 over
+P 井川亮太 R D 138 C D D D D D 0 over
+P 馬場拓弥 R B+ 147 B C D B D C 0 over
+P 常深颯太 R B 146 C C D C D C 0 over
+P 的場吏久 R B 142 D E E D E D 0 over
+P 石井康樹 R B 143 D E F D F D 0 over
+P 島本浩哉 L B 138 C C C D C D 0 over
+P 椎葉剛志 R B 146 D D E C E D 0 over
+P 木下里斗 R B 146 D E E C E D 0 over
+P 今朝丸裕樹 R B 144 D E E D E C 0 over
+P 伊東稜 L B 140 D E E D E D 0 over
+P 早瀬朔太 R B 144 D E E D E C 0 over
+P 能登嵩斗 R B 144 C D D C D C 0 over
+P 湯浅京巳 R B+ 148 B C C B C D 0 over
+P 浜地真純 R B 145 C C D C C D 0 over
 監督
 藤田 球児 -2 2 1 -2 2 0 1 2 2 2
 -
 名古屋ドラコンズ ドラコンズ D 名護屋ドーム
 野手
-CF 岡村勇希 L S F F F F F A A A C A B B E 0 -2
-2B 中田幹也 R S F F A F F F C B D B D B F 0 0
-RF 下林誠知 L P F F F F F C A A B A C C D 0 -2
-LF 細山成也 R P F F F F F C A C C A C C S 0 0
-1B J.ボスラ L P F C F D F C C D C B B C C 0 -2
-3B 冨永裕基 R P F F D D F F C B D B D C C 0 0
+CF 岡村勇希 L S F F F F F A A A C D B B E 0 -2
+2B 中田幹也 R S F F A F F F C B D E D B F 0 0
+RF A.ウォーダ R P F F F F F C B C C C C D B 0 0
+LF 細山成也 R P F F F F F C A C C D C C S 0 0
+1B 阿部敏樹 R S F D F D F C B C D B B C D 0 0
+3B 冨永裕基 R P F F D D F F C B D D D C C 0 0
 SS 山下泰寛 R S F F B C C F C C D C C C E 0 0
 C 加藤拓馬 R P B F F F F F A C D D D E E -1 0
-DH M.サノー R P F D F F F E C D D C C E B 0 1
-C 右伊雄太 R P C F F F F F S C D C D C E 0 0
-SS 村田開人 L S F F F F B F B B D B D B E 0 -2
-OF 川腰誠司 L P F F F F F B A B C B C C E 0 -2
-OF フライト健太 R P F F F F F C B C C B C C D 1 1
-OF 片山祐太郎 L P F C B F F C B C C B D B D 0 -2
-OF 太島洋平 L S F F F F F B C C D C D B E 0 -2
-1B 阿部敏樹 R S F D F D F C B C D B B C D 0 0
-3B O.カリスデ R S F C F C F D B C C B B D D 0 0
-SS C.ロドリゲ R P F F F D B F B C C B D C D 0 0
-SS 地野直人 R S F D D D C D C C D D D D E 0 0
-SS 土田竜空 L S F F B F B F B B D C C D E 0 -2
-C 本下拓哉 R P A F F F F F A D B B C D D 0 0
-3B 右川昂弥 R P F C F C F F B C C A C C B 0 0
+DH M.サノー R P F D F F F E C D D A C E B 0 1
+C 右伊雄太 R P C F F F F F S C D D D C E 0 0
+SS 村田開人 L S F F F F B F B B D E D B E 0 -2
+OF 片山祐太郎 L P F C B F F C B C C D D B D 0 -2
+OF 太島洋平 L S F F F F F B C C D A D B E 0 -2
+SS C.ロドリゲ R P F F F D B F B C C E D C D 0 0
+SS 土田竜空 L S F F B F B F B B D D C D E 0 -2
+C 本下拓哉 R P A F F F F F A D B C C D D 0 0
+3B 右川昂弥 R P F C F C F F B C C D C C B 0 0
 3B 高階周平 L S F F F C F F B C C B C C D 1 -2
-C 宇佐美真吾 L P B D F F F F A E D C C C E 0 -2
-OF 鵜海航宿 R P F F F F F C C D D C D D D 0 0
-C 岩橋康大 R P D F F F F F B C D D D D E 0 0
-2B 樋田正秀 L S F F C F C D D A D D D E E 0 -2
-2B 辻木倫太朗 R S F F C D C F B C D C D D D 0 0
-OF 尾由剛樹 L P F F F F F C C B E D D E E 0 -2
-SS 津由啓史 R S F F F D B F B B D C D D D 0 0
-C 山浅竜介 L S D F F F F F B D D D D D E 0 -2
-OF 福本悠馬 R P F F F F F D B D E D D D D 0 0
-C 日度騰揮 L P D F F F F F C D D D D E D 0 -2
-1B 川中利偉 R S F C C F F F C D E D D D D 0 0
-1B 岩川太峨 R P F D F D F F C D E D D D D 0 0
+OF 鵜海航宿 R P F F F F F C C D D D D D D 0 0
+OF 柴崎聖斗 L S F F F F F B B B C E C C D 0 -1
+C 前島藍 R P C F F F F F A D D E C D D 0 0
+C 清水智洋 R S D F F F F F B D E F D E F 0 0
+C 宇佐美真吾 L P C F F F F F C D D C D D D 0 -1
+C 右橋康太 R P C F F F F F B D E D D E E 0 0
+IF 辻本倫太朗 R S F F C D C F C C D E D E F 0 0
+OF 浜将乃介 R S F F F F F C B B E E D E F 0 0
+3B 林駿太 L P F D F D F F C C E F D E D 0 -1
+SS 津田啓司 R S F F D D C F C B E E D E F 0 0
+OF 川越誠二 L P F F F F F C B C D C D E D 0 -1
+IF 樋口正脩 L S F F C D D F C B E E D E F 0 -1
+C 味谷大成 L S D F F F F F C D E F D E F 0 -1
+IF 星野真星 R S F F C D C F C C E E D E F 0 0
+OF 能戸輝斗 L S F F F F F D B B E F D E E 0 -1
+IF 新保茉朗 R S F F C D C F C B D E D E F 0 0
+OF 花田旭太 R P F F F F F C B C D E D D D 0 0
 投手
 P 高階宏斗 R B+ 148 B B B B C A 0 over
 P 松葉貴広 L B+ 136 C B C B B B 0 over
@@ -199,152 +199,151 @@ P 橋本祐樹 L B+ 146 A C B B B D 0 over
 P 清水達哉 R A+ 148 B B A B A D 0 over
 P 斎藤綱紀 L A 138 B B B B C D 0 over
 P 藤島健人 R A+ 140 B B B B A D 0 over
-P A.アプレイユ R B+ 152 C C B B C D 0 over
 P 松山真也 R B+ 148 A B A B A D 0 over
 P 楳野雄吾 R B+ 146 C C D C C D 0 over
-P 三浦端樹 L B 138 C C B B C C 0 over
-P マーラ L B+ 146 B B C C C C 0 over
 P 伊東茉央 R C 140 B C B B C D 0 side
-P メヤヒ R A 144 B C D D C C 0 over
 P 根生昂 R B 144 C C D C D C 0 over
-P 福敬都 L C 138 C D B B B D 0 over
-P 中地礼亜 R B 144 B D D D D C 0 over
 P 草賀勝 R B+ 140 C B C C C C 0 over
-P 冨田幸之介 L B 140 C D C C D D 0 over
-P 松木平優大 R A+ 140 B C C C D C 0 over
 P 吉由聖弥 L B 144 B D C C D C 0 over
 P 高階幸佑 L B 140 C C C C D C 0 over
-P 有間惠叶 R A+ 138 C D D C D C 20 over
-P 今藤兼 L B+ 136 C D D D D C 18 over
-P 篠咲県忠 R B+ 150 C E D D D D 20 over
-P 槙野憲伸 L B 146 C E D D D D 18 side
-P 土生飛大 R B 142 C D C C C D 20 over
-P 楳津晃太 R B+ 150 A D D C C C 20 over
-P 林博入 R B+ 140 B C C C C D 22 side
-P マルちゃん L A 140 C D D D D D 18 over
-P 林山曉生 L B+ 136 C C D D D C 18 over
-P 井止剣哉 R B 146 C E D D D C 18 over
+P B.マクウィリアム R B+ 150 B C C C C C 0 over
+P 佐東一磨 L B 142 C D D C D C 0 over
+P 宮原蓮 L B+ 148 B C C B D B 0 over
+P 鈴木悠吾 R B 143 D E E D F D 0 over
+P 西田櫂理 L B 140 D E F E F D 0 over
+P 梅津晃太 R B+ 146 C D D B D C 0 over
+P 福敬人 L B 140 C C C C C D 0 over
+P 土生翔大 R B 145 D D E C E D 0 over
+P 松木平優大 R B+ 142 C C D C D C 0 over
+P 三浦瑞輝 L B 140 C D D D D C 0 over
+P 有馬恵叶 R B 142 D E E D E C 0 over
+P 森博斗 R B 145 D D E C E D 0 over
+P 中西聖樹 R B+ 149 B C C B C B 0 over
+P 桜井頼之助 R B+ 146 B C D B D C 0 over
+P 篠崎国正 R B 148 C E E C E D 0 over
+P 森山暁星 L B 142 D E E D E C 0 over
+P 福田幸之助 L B 144 D D E D E C 0 over
 監督
-井本 一樹 1 2 1 2 1 0 1 0 1 1
+工籐 公康 1 2 1 2 1 0 1 0 1 1
 -
 横浜ペイスターズ ペイスターズ DB 浜っ子スタジアム
 野手
-CF 渡会隆輝 L P F F F F F C B B C B C D D 0 0
+CF 渡会隆輝 L P F F F F F C B B C E C D D 0 0
 RF 佐野啓太 L S F D F F F C B C B A B B C 1 -2
-3B 宮崎俊郎 R P F F F B F F C D B S C B S 0 1
-2B 牧柊悟 R S F D B F F F B B B S B B B 0 0
-LF 筒井嘉智 L P F D F D F C C D D B B D A -1 -2
-1B D.ビシエ R S F D F F F F D D B C D C D 0 0
-SS 京田洋太 L P F D F C B F A B D B C C E 0 -2
-C 山本雄大 R S A F F F F F S C C A D C D 1 0
-OF 蛯名達夫 R S F F F F F C B B B B C C D 0 0
-IF 三森大樹 L S F C B C F D B A D B B C E 0 -2
-SS 林拓真 L S F F C D C F B B D C D C E 0 -2
-OF 神里和樹 L S F F F F F C B B B B C D E 0 -2
-SS 石神泰輝 L S F F F F B F B B D C D C E 0 -2
-C 松尾史恩 R P C F F F F F B C C C D D D 0 0
+3B 宗祐磨 L P F F F B F F A B C C B C E 0 0
+2B 牧柊悟 R S F D B F F F B B B C B B B 0 0
+1B 筒井嘉智 L P F D F D F C C D D B B D A -1 -2
+LF 蛯名達夫 R S F F F F F C B B B D C C D 0 0
+SS 京田洋太 L P F D F C B F A B D C C C E 0 -2
+C 山本雄大 R S A F F F F F S C C D D C D 1 0
+IF 三森大樹 L S F C B C F D B A D C B C E 0 -2
+SS 林拓真 L S F F C D C F B B D E D C E 0 -2
+OF 神里和樹 L S F F F F F C B B B C C D E 0 -2
+SS 石神泰輝 L S F F F F B F B B D E D C E 0 -2
+C 松尾史恩 R P C F F F F F B C C E D D D 0 0
 2B 柴田龍拓 L P F F C C C F B C D B C C D 0 -2
-1B C.ハメス B P F E F F F D B C E B C C B 0 0
-OF 梶原昂輝 L S F F F F F D B B C B D C D 0 -2
-IF 嘉藤響 R S F F C C C F C C D C C C E 0 0
-C 小市尊 R P C F F F F F B D C C D C E 0 0
-DH SS森敬人 L P F F F F B F B B C C C D E 0 -2
-C 戸柱恭隆 L P C F F F F F B D C B C C D -1 -2
-OF 関根大紀 L S F F F F F C B B D B C C D 0 -2
-OF 井上絢度 L P F D F E F C C C D D D E E 0 -2
-C 益子京介 R P D D F F F F B D D D D D E 0 0
-C 東妻淳平 R S D F F F D B C D E D C E 0 0
-SS 田打真翔 R S F F F D C F B B D C D D D 0 0
-OF 武由陸久 L P F F F F F D B C D C D D D 0 -2
-C 八鬼隆平 R P D D F F F F B C D D D D E 0 0
-OF 浜翔介 L S F F F F F C B B D C D D E 0 -2
-1B 中田康一朗 L P F D F D F D C C D C C D C 0 -2
-2B 鳴瀬脩人 R S F F C F C F B C D C D D E 0 0
-2B 西薪賢次 R S F F C D C F C B C B C D D 0 0
-C 上申凌太 L P E F F F F F C D E E D E E 0 -2
-1B 鈴本連 R P F D F D F F B D E D D E E 0 0
-1B 高水沢郁未 L P F D D D F F C D D D D E E 0 0
+OF 梶原昂輝 L S F F F F F D B B C D D C D 0 -2
+IF 嘉藤響 R S F F C C C F C C D E C C E 0 0
+C 小市尊 R P C F F F F F B D C E D C E 0 0
+SS 森敬人 L P F F F F B F B B C D C D E 0 -2
+DH 宮崎俊郎 R P F F F B F F C D B A C B S 0 1
+C 峰井博希 R P B F F F F F A D B B C C D -1 -1
+OF N.ベラスケ R P F F F F F D B C D D C D B 0 0
+IF 保西雅紀 R P F D C C F F B C D E D D C 0 0
+OF 杉本寛斉 L P F F F F F C B C D E D D C 0 -1
+C 神里陸斗 R S D F F F F F B D E F D E F 0 0
+OF 坂口渉太 L S F F F F F C B B E F D E F 0 -1
+3B 井ノ上絢登 L P F D F D F D C C D E D D D 0 -1
+IF 知野直斗 R P F D C D F F C B D D D E E 0 0
+C 東妻純兵 R P D F F F F F B D E E D E E 0 0
+C 益子京介 R S D F F F F F B D E E D E F 0 0
+OF 勝又温司 R P F F F F F D B C E E D E E 0 0
+IF 田内真斗 R S F F D D D F C C E F D E F 0 0
+IF 高見沢郁魅 L S F D F D F F C D E F D E E 0 -1
+1B 小田康二郎 L P F C F D F F B C C E C C B 0 -1
+IF 宮下朝洋 R P F D C D F F C C D E D D D 0 0
+SS 成瀬脩斗 R S F F C D C F B B D E D E F 0 0
 投手
 P 東勝樹 L B+ 140 B A A B B A 0 over
 P 武田雄 R B+ 144 B B B B C C 0 over
 P J.デュプラン R A 148 A C B C C B 0 over
 P 石田雄太郎 R C 140 A C C B D C 0 over
-P 藤波晋太郎 R B 146 A E D C D B 0 over
 P 平良健太郎 R C 140 C A B B B C 0 side
-P 中川隼 R C 130 C B C B B C 0 over
 P 宮城湯太 R B 142 A C B B B D 0 over
 P 坂元裕哉 L B+ 142 B B B B C D 0 over
 P 伊勢広夢 R B+ 144 A C B B C D 0 over
-P J.ルイス R B 154 B D C D D D 0 over
 P 入江大星 R B+ 144 A B C B C D 0 over
 P S.レイノル R B 152 C D C C C D 0 over
 P A.コック L B 146 B D C D D C 0 over
 P 吉野弘樹 R A+ 142 B C D C D C 0 over
-P 佐々木千早 R C 138 B C B B B D 0 over
-P 大貫信一 R B+ 140 C C C C C B 0 over
 P 中川虎太 R A+ 148 B C C C C D 0 over
 P 山崎康明 R B 144 B B C B C D 0 over
 P 森原浩平 R B+ 144 B B B C C D 0 over
 P 石田健太 L A+ 138 B C B C C C 0 over
-P 小園健人 R B+ 142 C C C D D C 0 over
 P 松本稜人 R A 142 C C C C C C 0 over
 P 竹田陸玖 L A 140 B C C C C C 0 over
-P 堀岡勇人 R A 144 C C C C D D 0 over
 P 篠木健太 R B 150 C D D C D C 0 over
-P 尾形崇都 R B+ 150 B C D C D C 20 over
-P 若杉尚揮 R B 144 C C D C D D 20 over
-P 阪口翔風 R B 144 C C D C D C 16 over
-P マルッセ R B 148 B D D C D D 20 over
-P 石田正貴 L C 128 C D D C C D 20 side
-P 橋木達也 R B+ 140 C D D D D D 20 over
-P 深澤鳳之介 R B+ 134 C D D D D C 18 side
-P 嶋田舜哉 R B+ 146 C D C D D C 18 over
-P 堅山告心 L B+ 140 C D D D D C 18 side
+P 広畑敦也 R B 145 C C D C D D 0 over
+P 菊地吏久 R B 144 C D D C D D 0 over
+P 星野世奈 R B+ 149 B C D B D C 0 over
+P 小金井凌星 R B 143 D D E D E C 0 over
+P 木口永斗 R B 144 D E E D E D 0 over
+P 堀岡隼斗 R B 145 C D D C D D 0 over
+P 佐々太千隼 R B 142 C C D C C D 0 side
+P 深沢鳳助 R B 142 D D D D D C 0 over
+P 庄司陽人 L B 141 D D E D E C 0 over
+P 若松尚樹 R B 145 D E E D E D 0 over
+P 坂口翔太 R B 144 D E E D E C 0 over
+P 島田舜哉 R B+ 148 B C D B D C 0 over
+P 片山皓真 L B 144 C D D C D C 0 over
+P 小園健大 R B 144 C D D C D C 0 over
+P 岩田将樹 L B 138 C C D C C D 0 side
+P 吉岡暖太 R B 144 D E E D E C 0 over
 監督
 相河 亮次 -2 2 2 1 2 0 1 2 1 1
 -
 広嶋ガープ ガープ C マスダスタジアム
 野手
-CF 大盛歩 L S F F F F F B A B C A C C C 0 0
-LF ファビ R P F F F F D B B C C A B C B 0 0
-SS 大園海人 L S F F C B B F B B A S B A C 1 -2
-3B 佐々太泰 R P F F F D F D C C D B C C D -1 0
-C 阪倉省吾 L P B F F F F F C C D A B C B -2 0
-1B モントロ R P F C F F F F C D C B B C C 0 0
+CF 大盛歩 L S F F F F F B A B C D C C C 0 0
+LF 野間峻平 L S F F F F F B A C C C C C E 1 -2
+SS 辰巳鴻之介 R S F F C D F C C A E E E E E 0 0
+3B 佐々太泰 R P F F F D F D C C D D C C D -1 0
+C 大田光 R S A F F F F F S D D C C B E 0 0
+1B モントロ R P F C F F F F C D C C B C C 0 0
 2B 菊地涼介 R S F F A F F F A B C A D B E 0 0
 RF 穐山省吾 L P F F F F F B A B B A C C C 0 -2
-DH 中村奨誠 R P F F F F F C B C C A C C B 0 0
-SS 谷野雅也 L S F F F F A F A B D B C B E 0 -2
+DH 中村奨誠 R P F F F F F C B C C D C C B 0 0
 C 石原貴紀 R P B F F F F F B D E C D C E 0 0
-OF 末包翔大 R P F F F F F C C D C A B C A 0 0
-OF 田村俊祐 L P F D F F F D B C C B D C E 0 -2
-C 二俣翔太 R P D F F F F D B C C B D C E 0 0
-2B 辰巳鴻之介 R S F F C D F C C A E D E E E 0 0
+OF 末包翔大 R P F F F F F C C D C D B C A 0 0
+C 二俣翔太 R P D F F F F D B C C E D C E 0 0
 3B 林宏汰 L S F D F C F D C C E D D D E -1 -2
-SS 後川誠太 R S F F C F C F C C E C D C E 1 0
-OF 野間峻平 L S F F F F F B A C C B C C E 1 -2
 C 相澤翼 R P B F F F F F A C D B C D E 0 0
 OF 堂森翔太 R P F D F F F C B C C C D C F 0 0
-1B 宇田湘大 R P F D F D F F B C D C D D E 0 0
-C 高木翔太 R P D E F F F F C D E D E D E 0 0
-C 持田泰輝 L P D F F F F F B D D C D D E 0 -2
-C 清本叶人 L P D E F F F F B D D D D E E 0 -2
-OF 久保理 R P F F D F F C B B C B D D D 0 0
-1B 中田有仁 R P F D F F F F D D D D D E D -1 0
-OF 仲村貴宏 L P F F F F F D D C E D D E D 0 -2
-1B 渡辺悠都 R P E D F F F F B E D D D D E 0 0
-SS 西河篤夢 L S F F F F C F B B D C D D E 0 -2
-OF 名腹典彦 R P F F F F F C C B D C D E E 0 0
-OF ロベルタ R P F F F F F D C D E C D E C -1 0
-1B レミレーズ R P F E F E F F C C E C D E C 0 0
-C 安武俊善 R P E F F F F F B D E D D E E 0 0
-C 小森結大 L P D F F F F F C D E D D E E 0 -2
-2B 岸元中希 L P F F D F D D C A E D D E E 0 -2
+1B 宇田湘大 R P F D F D F F B C D E D D E 0 0
+C 高木翔太 R P D E F F F F C D E E E D E 0 0
+C 持田泰輝 L P D F F F F F B D D E D D E 0 -2
+C 清本叶人 L P D E F F F F B D D E D E E 0 -2
+OF 久保理 R P F F D F F C B B C E D D D 0 0
+IF 山里宝太 R S F F B C B F B B C E C C D 0 0
+C 西野啓弥 R P C F F F F F B D C E C D C 0 0
+IF 光弘帆貴 L S F F D D D F C C E F D E F 0 -1
+OF 中村貴博 L P F D F F F D B C D E D D E 0 -1
+3B 渡辺悠斗 R P F D F D F F C D E F D D D 0 0
+1B 仲田侑人 R P F D F F F F C E E F D E D 0 0
+2B 佐藤啓助 L S F F C D F F C B D E D D F 0 -1
+IF 前川誠大 R S F F D D D F C C E E D E F 0 0
+OF 名原典久 R S F F F F F C B A E F D E F 0 0
+OF ロベルタ R P F F F F F D B C E F D E D 0 0
+OF 平川蓮太 B P F F F F F B B A C E C C B 0 0
+IF 勝田誠 L S F F C D C F B B D E D D F 0 -1
+IF 西川篤斗 R S F F D D D F C B E F D E F 0 0
+2B 羽月隆太朗 L S F F B D C D B A D D D D F 0 -1
+OF 宇草孔樹 L P F F F F F C B A D D D E D 0 -1
 投手
-P 森下雅仁 R A+ 144 C A B B B B 0 over
 P 床田宏樹 L B+ 142 C B A B B A 0 over
 P 大世良大地 R A+ 142 C B B B B B 0 over
 P 高大一 L A+ 140 B B B C B C 0 over
+P 東濱巨 R B+ 140 C B B B B C 0 over
 P 栗林良次 R A+ 144 A B B B B C 0 over
 P 森昇平 L B+ 142 B B D C C C 0 over
 P 玉村省吾 L B 138 C B C D C C 0 over
@@ -354,164 +353,157 @@ P 岡本瞬 R B+ 142 A B B C C D 0 over
 P 中崎昇太 R B+ 144 B B B C C D 0 over
 P 森浦大介 L B+ 142 B B B A B D 0 over
 P タークノ R B+ 148 B D C D C C 0 over
-P 杉本竜也 R A+ 142 C D D C C D 0 over
 P 高階昂也 L B+ 140 C C D D D C 0 over
 P アトゥーワ R B 140 C C C C C C 0 over
-P バーン L B 148 A B C B B D 0 over
-P 増田武尚 R B+ 144 B D D C D D 0 over
 P 恒廣羽也斗 R A+ 144 B C C C C B 0 over
 P 右藤柳之介 L A+ 138 B D C C C C 0 over
 P 堀江敦哉 L B+ 148 B C D B D D 0 over
 P 近藤淳志 R B+ 136 C C B C C C 0 over
-P ゲムナブ R B+ 146 B C C C D D 0 over
 P 斎藤優汰 R A 140 C D D D C C 0 over
-P 葉谷部銀次 L B+ 142 B D D D D D 0 over
 P 滝田一樹 L B 142 B D C C C C 0 over
-P 飛鷹暖巳 R B+ 140 C D D D D C 18 over
-P 鈴本健也 R D 128 D B B B A C 22 under
-P 辻太雅 L A 136 C D D D D C 18 over
-P 斎藤太直 R B+ 144 C C D D D C 18 over
-P 宮藤奉己 R B+ 150 C D D D D D 18 side
-P 赤本晴也 R B+ 146 C D D D D C 18 over
-P 高本快太 R A 144 D C D D D C 18 over
-P 松田建 R B 142 C D D D D C 18 over
-P 武下海都 L B 132 D C D D D C 18 over
+P C.マギィ R B+ 150 B C C C C C 0 over
+P 白圭輔 R B+ 144 B C D C C D 0 over
+P 野原元輝 R B 146 C C D C D C 0 over
+P 吉川凌兵 R B 143 D E E D E C 0 over
+P 森煌成 R B 144 D D E D E D 0 over
+P 大道温樹 R B 145 C D D C D D 0 over
+P 長谷部銀二 L B 142 C D D D D D 0 over
+P 日高暖樹 R B 142 D E E D E C 0 over
+P 赤塚健斗 R B 145 D E E C E D 0 over
+P 菊地ハルノ R B 146 D E F D F D 0 over
+P 松本竜哉 R B 144 C D D C D D 0 over
+P 斉藤汰直 R B+ 148 B C D B D C 0 over
+P 工藤泰紀 R B 148 C E E B E D 0 over
+P 赤木晴也 R B 145 D D E C E C 0 over
 監督
 新居 貴弘 0 2 1 1 2 0 2 2 2 2
 -
 神宮スパローズ スパローズ S 神宮スタジアム
 野手
-SS 永岡秀樹 L P F F F D B F A B C A C B D 0 -2
-RF サンターノ R P F F F F F C B C B A A C B 1 0
-C 湖賀優大 R S C F F F F F S D C B C C E 0 0
-1B オズノ R P F B F F F F B C C A B C B 1 0
-3B 弐岡龍世 L S F F C D C F C C C B C C D 0 -2
-RF 益田珠 R P F D D D F D C C C C D D D 0 0
-CF 岩多幸宏 L S F F F F F B C B D C D D E 0 -2
-2B 酉村瑠伊斗 L P F F C D F C B B C B D D D 0 -2
+SS 永岡秀樹 L P F F F D B F A B C D C B D 0 -2
+RF サンターノ R P F F F F F C B C B B A C B 1 0
+C 湖賀優大 R S C F F F F F S D C D C C E 0 0
+1B オズノ R P F B F F F F B C C B B C B 1 0
+3B 弐岡龍世 L S F F C D C F C C C D C C D 0 -2
+RF 益田珠 R P F D D D F D C C C E D D D 0 0
+CF 岩多幸宏 L S F F F F F B C B D E D D E 0 -2
+2B 酉村瑠伊斗 L P F F C D F C B B C E D D D 0 -2
 C 中邨悠平 R P A F F F F F A C D B D B D 0 0
-IF 赫羽由紘 R P F D C D D C B C B B D C E 0 0
-OF 波木秀尊 R P F F F F F B B A D A C C C 0 0
+IF 赫羽由紘 R P F D C D D C B C B E D C E 0 0
+OF 波木秀尊 R P F F F F F B B A D E C C C 0 0
 2B 山由哲人 R P F F C C F F B B D A B B B -1 -1
-C 肉山壮真 R P D D D D F D B D B B C D C 0 0
-3B 茂本栄五郎 L P F C C C F F B C B A C C C 0 0
-SS 伊東琉偉 R S F F C D C F B C D C D D D 0 0
-C 鈴本叶 R S D F F F F F A D D D D D E 0 0
-C 柿崎友哉 R P C F F F F F B D D C D D D 0 0
-C 杉本直樹 R P B F F F F F B D C B D C D 0 0
-2B 官本丈 L S F C C F F D B B B A D C C 0 0
-2B 仙野辺翔 R S F F B C C C B B D C D D E 0 0
-1B 喜多村恵吾 R P F D C E F F C D D C D D D 0 0
-OF 沢井廉 L P F D F F F C C D D C D D D 0 0
-OF 圓山和郁 L P F F F F F B B B C B D C D 0 -2
-OF 汐見泰隆 R P F F F F F B B A C A D C C 0 0
-C 橋下星哉 L S E F F F F D C B D D D E E 0 -2
-OF モイアウト L P F F F F F C C C D D D E D -1 -2
-C 矢野泰次朗 R P D F F F F F B D E D D D E 0 0
-3B 待下歩叶 R P F F F C F F B C D C D E C 0 0
-SS 待川冷央 L S F F C F B F B B C C D D E 0 -2
-2B 岩井巧海 R S F F C C C F C D D D D D E 0 0
-C 中河托真 R P D F F F F F B C D D D E E 0 0
-2B 沢野聖祐 L P F F C F C F B D E D E E D 0 -2
-1B 根木士辰昇 L P F D F F F D C D E D E D E 0 -2
-1B 鷹野颯大 R P F D F D F F C C E D E D E 0 0
-C 松木竜介 R P D F F F F F B B E C E D D 0 0
+C 肉山壮真 R P D D D D F D B D B D C D C 0 0
+SS 伊東琉偉 R S F F C D C F B C D E D D D 0 0
+C 鈴本叶 R S D F F F F F A D D E D D E 0 0
+C 柿崎友哉 R P C F F F F F B D D D D D D 0 0
+C 杉本直樹 R P B F F F F F B D C E D C D 0 0
+2B 官本丈 L S F C C F F D B B B D D C C 0 0
+OF 沢井廉 L P F D F F F C C D D E D D D 0 0
+OF 圓山和郁 L P F F F F F B B B C E D C D 0 -2
+OF 汐見泰隆 R P F F F F F B B A C C D C C 0 0
+OF 関根大紀 L S F F F F F C B B D D C C D 0 -2
+OF 藤沢涼助 L P F F F F F B B B C E C C C 0 -1
+OF 佐藤悠大 R P F F F F F C B C D E C D C 0 0
+C 福原聖也 R P C F F F F F B D D E C D D 0 0
+IF 高田瑛太 R S F F D D D F C C E F D E F 0 0
+IF 渡辺隼助 R S F F D D D F C B E F D E F 0 0
+OF モイセフ L P F F F F F D C C E F D E D 0 -1
+SS 田中陽斗 R S F F D D D F C C E F D E F 0 0
+C 矢野泰次郎 R P D F F F F F B D E F D E E 0 0
+OF 浜田太貴 R P F F F F F D B C D D D E D 0 0
+3B 松下歩斗 R P F C F C F F B B C E C C B 0 0
+SS 松川玲太 L S F F C D B F B A D E C D E 0 -1
+IF 鈴木蓮五 L P F D F D F F C C E F D E E 0 -1
+IF 石井巧太 R S F F C D C F B B D E D E F 0 0
 投手
 P 吉村貢司朗 R B+ 146 B B C C B B 0 over
 P 仙野太一 L B+ 140 C C D C D C 0 over
 P 髙梨裕稔 R C 142 A B C D C C 0 over
 P 小川泰浩 R B+ 140 B C D C D B 0 over
 P 澳川恭伸 R B+ 142 B C D C C C 0 over
-P 小沢怜史 R A+ 140 B B B B B C 0 side
 P 大西広輝 R C 146 D B A B B D 0 over
 P 庄司宏太 L B 142 B D C C C D 0 over
 P 星知也 R B+ 146 B C B B C D 0 over
 P 圓山翔大 R B+ 144 C B A B B D 0 over
 P 木澤尚史 R B+ 146 B B B B B D 0 over
-P キバダー L B+ 150 B C D C C D 0 over
-P リランソ R B 148 B D C C D D 0 over
-P ウォルトー R B 150 C D C D D D 0 over
 P 右山泰稚 R B+ 142 B B B B C D 0 over
-P 畑口麗斗 L B 138 B B B B B D 0 over
-P 青柳光洋 R C 140 C B D B D B 0 under
 P 髙階奎二 L A+ 144 B C C D C B 0 over
 P 谷崎拓也 R B+ 142 C C C B C D 0 over
 P 中邨優斗 R B+ 150 B B C C C C 0 over
-P 右川雅規 L D 128 D A C D A C 0 over
-P 葉谷川宙輝 L B+ 142 C C C B D D 0 over
 P 清水昇太 R B+ 142 B C D C C D 0 over
 P 坂口皓介 R B+ 142 C C D C D C 0 over
-P 阪本拓己 L B 140 C C D D D C 0 over
 P 杉本健吾 R B+ 142 C B C C C C 0 over
-P 下河隼右 R B 130 C E D D D C 18 under
-P 沼口将平 R B+ 140 C D D D D C 20 over
-P 太道音貴 R B+ 140 D B D D D D 22 over
-P 山咲大陽 R B 140 C C D D D D 20 side
-P 増井翔大 L A 140 C C C D D C 18 side
-P 西館昂太 R B 140 C C C C C C 20 over
-P 竹田目向 R B 140 D D D D D C 18 over
-P 佐藤拓真 L B 136 D E E D E D 18 side
-P 酉浜勇月 R B 140 C D D D D C 18 over
+P 岩田俊介 R B+ 148 B B D C C D 0 over
+P J.シュスタ L B+ 148 C D C C D B 0 over
+P L.ブラッサ R B 146 C D D C D C 0 over
+P G.アクトン R B 150 B D D B D D 0 over
+P N.ガルシア R B 148 C D D C D D 0 over
+P 川平真哉 R B 143 D E E D E D 0 over
+P 石沢大和 R B 142 D E E D E C 0 over
+P 田口麗人 L B+ 140 B C C C B D 0 over
+P 竹山日向太 R B 143 D D E D E C 0 over
+P 下川隼助 R D 132 C D D D D C 0 under
+P 沼田翔兵 R B 144 D E E D E D 0 over
+P 鈴木康兵 R B 145 D D E C D D 0 over
+P 石原勇樹 L B 140 D E E D E C 0 over
+P 山崎大洋 R B 146 C D D C D C 0 over
+P 増居翔大 L B 143 C C D C D C 0 over
+P 飯田琉人 R B 145 D D E C E D 0 over
+P 佐藤琢真 L B 142 C D D C D D 0 over
+P 広沢優 R B 146 D E E C E D 0 over
 監督
-沼山 隆大 1 2 1 1 1 0 1 1 1 1
+池山 隆大 1 2 1 1 1 0 1 1 1 1
 -
 大坂バッファーズ バッファーズ B 大坂ドーム
 野手
-3B 宗祐磨 L P F F F B F F A B C B B C E 0 0
-LF 酉川龍馬 L S F F F F F B B C B A B B D 1 1
-SS 紅林弘太 R P F F F F A F A C C A B C C 0 0
-RF 杉本裕太 R S F F F F F B A C D A C D A 0 0
-DH セイモー L P F C F F F F D E D B B D S 0 0
-1B 頓宮裕太 R P F C F F F F B E C B B C B 0 0
+3B 広岡大志 R P F D F C F C B C C D C C D 0 0
+LF 酉川龍馬 L S F F F F F B B C B B B B D 1 1
+SS 紅林弘太 R P F F F F A F A C C D B C C 0 0
+RF 杉本裕太 R S F F F F F B A C D B C D A 0 0
+DH 森友也 L P B F F F F F A C C B B B A 0 0
+1B 平沼翔大 L P F D C C F D C C C D C B E 1 1
 C 若月健太 R P A F F F F F A D C B B C D 0 0
-CF 中川圭人 R S F F F F F B B B B A B B C 1 1
-2B 太田涼 R P F C B F F F B B B A C B C 1 1
-C 森友也 L P B F F F F F A C C S B B A 0 0
-OF 麦田祐介 L P F F F F F B B A C B D C E 0 0
-IF 酉野真弘 L S F F C C F F C C B B C C E 0 0
-C 福永翔 R P D F F F F F B D E D D E D 0 0
-IF 広岡大志 R P F D F C F C B C C B C C D 0 0
+CF 麦田祐介 L P F F F F F B B A C E D C E 0 0
+2B 太田涼 R P F C B F F F B B B D C B C 1 1
+C 福永翔 R P D F F F F F B D E E D E D 0 0
 IF 大城浩二 R S F D C C C F B C D C C D E 0 0
-IF 平沼翔大 L P F D C C F D C C C B C B E 1 1
-OF 来田涼太 L S F F F F F C B B C B D C E 0 0
-IF 野口智也 L S F F C C C F B C C C D D E 0 0
-1B 内藤豊 R P F D F D F F C D D D D D D -1 -1
-C 右川亮 R S C F F F F F B D D C D D D 0 0
-OF 渡部遼太 L S F F F F F C C B E C D D D 0 0
-OF 池田陵太 R S F F F F F C C C D C D D D 0 0
-OF 杉澤竜 L S F F F F F C C B D C D E D 0 0
-SS 横山聖也 L P F F F D C F B D D D E D E 0 0
-C 堀柊也 R S D F F F F F A C D C E D D 0 0
-1B 山仲稜真 L P F D F F F D C C D D D E D 0 -2
-OF 久保田洋祐 R P F F F F F C B B D B D C D 0 0
-C 野下土耀 R P D F F F F F B C D D D E D 0 0
-2B 太里昂星 L P F D B D D D C B D C D C E 0 -2
-OF 元兼大 R S F F F F F C B C D C D D E 0 0
-C 田嶋光佑 R P C F F F F F B D D D D E D 0 0
-1B 円堂成 L P F D D D D D B C D C D D D 0 -2
-C 村上橋一郎 R S D F F F F F C D D D D D E 0 0
-1B ドール R P F D D D F F C B D C D E C 0 0
-SS 中酉創太 R P F F F F D F B D E D D D E 0 0
+OF 来田涼太 L S F F F F F C B B C D D C E 0 0
+IF 野口智也 L S F F C C C F B C C D D D E 0 0
+1B 内藤豊 R P F D F D F F C D D E D D D -1 -1
+C 右川亮 R S C F F F F F B D D D D D D 0 0
+OF 渡部遼太 L S F F F F F C C B E E D D D 0 0
+OF 池田陵太 R S F F F F F C C C D E D D D 0 0
+OF 杉澤竜 L S F F F F F C C B D E D E D 0 0
+SS 横山聖也 L P F F F D C F B D D E E D E 0 0
+C 堀柊也 R S D F F F F F A C D E E D D 0 0
+C 戸柱恭隆 L P C F F F F F B D C C C C D -1 -2
+OF L.ピネダ L P F F F F F D C C E F D E C 0 -1
+OF 春山陽斗 R P F F F F F C B B D E C D C 0 0
+1B 頓宮裕馬 R P E C F F F F C D C B C D B 0 0
+OF 茶野篤正 L S F F F F F C B B D D D D F 0 -1
+OF 福田周兵 L S F F D F F C C B B B C D F 0 -1
+C 山中稜馬 L P D F F F F F C D D F D D E 0 -1
+SS 今坂幸輝 L S F F D D D F C B E F D E F 0 -1
+OF 元謙大 R P F F F F F C B B D E D E E 0 0
+IF 大里昂星 L S F F C D C F C B D E D E F 0 -1
+IF 遠藤誠 L S F F C D C F B B D E D E F 0 -1
+IF 宜保翔太 L S F F C D C F C B D D D E F 0 -1
+OF 窪田洋助 R P F F F F F C B B E F D E E 0 0
+IF 河野聡大 L S F F C D C F C B D E D E F 0 -1
+IF 清水武蔵太 R P F D F D F F C D E F D E E 0 0
 投手
 P 宮城大地 L A+ 146 B A B C B B 0 over
 P 九里亜連 R C 140 B B B C B B 0 over
 P エスビーノサ R B+ 148 B B B B C B 0 over
 P 田嶋大輝 L B+ 140 C B C C C B 0 over
-P 曽谷竜平 L B+ 146 B B B C C C 0 over
-P 東晃平 R B+ 146 C C B B B C 0 over
-P 川瀬健斗 R A+ 140 C C B B C D 0 over
-P ヘルトモ R B 144 B C B B A D 0 over
 P 岩崎翔 R A+ 148 B B B C C D 0 over
 P 山崎颯太 R B+ 146 B C D C C D 0 over
 P 才木海斗 R B+ 146 B C B B B D 0 over
 P マチャデ R B 154 A C C C B D 0 over
-P 平野佳樹 R A+ 140 A C D C D D 0 over
 P 鈴木浩志 R B+ 146 B C D D D C 0 over
 P 山下舜平 R A+ 148 B C D C C C 0 over
 P 高島泰斗 R B+ 144 C B D C C C 0 over
 P 古田島成 R C 146 B C D C C D 0 over
-P 山田修二 L B+ 140 B C D B D D 0 over
-P 阿部翔大 R B+ 142 B C D C C D 0 over
 P 斎藤響介 R B+ 144 B C D C C C 0 over
 P 富山凌太 L B+ 138 B C C C C D 0 over
 P 吉田輝星 R B+ 142 B D C C C D 0 over
@@ -519,207 +511,214 @@ P 山岡泰介 R B+ 138 C B C B D C 0 over
 P 東松快成 L B+ 142 B C C C D C 0 over
 P 権田琉星 R B 142 C D D D D C 0 over
 P 椋木蓮 R B+ 142 B A D B D C 0 over
-P 佐藤ニ磨 L B 140 C C C C D C 18 over
-P 寺東成豨 R B+ 144 C C D C C C 18 over
-P 人山海都 R B 144 D D D D D D 18 over
-P 藤河敦哉 R B 146 C C D D C C 18 over
-P 林陽木 R B 144 C C C D D C 18 over
-P 佐藤流星 L A 140 C C D D D C 16 side
-P 高屋船 R A 144 C C D D D C 18 side
-P 宇田川祐希 R B+ 146 A D C B C D 24 over
-P 木田仁川 R B+ 146 C C D D D D 22 over
+P 藤波晋太郎 R B 146 A E D C D B 0 over
+P 中地礼亜 R B 144 B D D D D C 0 over
+P 酒井知史 R B+ 144 C C C C B D 0 over
+P J.ウルキディ R B+ 148 B B B B C B 0 over
+P K.ニコラス R B 152 B D C B D D 0 over
+P 角田楓人 R B+ 148 B C C B D B 0 over
+P 仲井真 R B 146 B D D C D C 0 over
+P 近藤琉唯人 R B 142 D E F E F D 0 over
+P 野村亮助 R B 143 D D E D E C 0 over
+P 千葉汐海 L B 142 D D E D E D 0 over
+P 曽谷龍兵 L B+ 146 B C C B C B 0 over
+P 東晃兵 R B+ 146 B C B B C C 0 over
+P 阿部翔大 R B+ 144 B C C B C D 0 over
+P 川瀬堅人 R B 144 C D D C D D 0 over
+P 藤川敦哉 R B+ 148 B D D B D C 0 over
+P 森陽輝 R B 147 C D D C D C 0 over
 監督
 森田 守 -1 2 2 1 2 -1 1 2 1 0
 -
 幕張マーリンズ マーリンズ M マーリンスタジアム
 野手
-LF 西川史朗 R P F F F F F B A B C B C D D 1 1
-CF 高部英斗 L S F F F F F B B A C A C B E 0 0
-1B ソード R S F C F F F F C E C A B C A 0 0
-DH 山口浩輝 R P F F F F F D B D C B C D A 1 1
-C 寺地隆星 L S D F F D F F B D D C D C C 0 0
-RF 山本大翔 R P F F F F F C B D E C C B D -1 -1
-3B 安田尚則 L P F F F B F F B D C B B C C 0 0
-SS 友杉敦輝 R S F F F F C F C A D B D B E 0 0
-2B 小川竜成 L S F F B F F F B A D C D D E 0 0
-2B 池田頼翔 R P F F C F F F C C D C D D D 0 0
-3B 上田希由斗 L P F F F B F F C B D B D D C 0 0
-CF 藤原恭平 L P F F F F F B A B C A C D C 1 1
-SS 藤岡雄大 L S F F F F B F A C C B C B E 0 0
-C 佐藤都志 L P C F F F F F S D B A B C C 0 0
-C 田村竜弘 R P C F F F F F A C C C C E D 1 1
-RF 愛飛 R P F F F F F B A B C B C D D -1 -1
-SS 茶谷健志 R S F C C C C F B C D C C C E 0 0
-OF 岡 大洋 R P F D F F F A B A C A C C D 0 0
-DH ブランコ L P F F F F F D C E C B B D A -1 0
-2B 宮崎竜星 L P F F B D C F C B E C D C E 0 0
-OF 和田康四郎 L P F F F F F B B A D B D D D -1 -1
-OF 角中克也 L P F F F F F D C D B D D D E 0 0
-2B 中村将吾 R S F F C C F F B C C B B B D -1 -1
-OF 石川真吾 R S F F F F F C B C C D C D F 0 0
-C 松川虎男 R P B F F F F F B D D C B D E 0 0
-C 植川将大 R P D F F F F F B C D C E D D 0 0
-SS 銀田優大 L P F F F D C F C C C D D D E 0 -2
-SS 岩垣雅山 R P F F D D C D B C D C D D D 0 0
-C 立梅由字 L P D D F F F F B D D D D D E 0 -2
-1B 桜丼トウヤ R P F D F D F F C C D C D D D 0 0
-C 岡木了木 R P E F F F F F C C E D D E E 0 0
-SS 山咲強 L S F F C F B D B C D B D B D 0 -2
-SS 松岩信七 R S F F F F D F B B E D E E D 0 0
-OF 杉田了 L S F F F F F D C A D D D E E 0 -2
-OF アーセベル R P F E F F F D C C D C D E C 0 0
+2B 小河龍成 L S F F B F B F B B B D D A E 0 -2
+SS 大園海人 L S F F C B B F B B A C B A C 1 -2
+RF 西山史礁 R P F F F F F B A B B D C B D 2 0
+LF 山口航暉 R P F C F F F C B C B C C C C 1 -1
+3B 安田尚献 L P F C F C F F B C C C C C C 0 -2
+DH 阪倉省吾 L P B F F F F F C C D C B C B -2 0
+C 佐藤郁志也 L P B D F F F F S C D C B C D 0 -1
+CF 高部瑛人 L S F F F F F B B A D D C B D 0 -2
+1B 池谷来翔 R P F C D C F F C C C C D C E 0 0
+C 松河虎生 R P B F F F F F B C D D B D D 0 0
+C 寺池隆成 L S D F F D F F B D C D D C C 0 -2
+OF 山本大人 R P F F F F F C B D D E C D B 0 0
+OF 和田康士郎 L P F F F F F B B A D C D E D -1 -2
+3B 上田希由祥 L P F C C C F F C C D E C C D 0 -2
+2B 宮嵜竜成 L P F F B D C F C B D D D C D 0 -2
+OF 井上宏大 R P F F F F F D B D D D D D D 0 0
+OF 丘大海 R P F D F F F A B A D C C C C 0 0
+SS 茶谷健汰 R S F C C C C F B C D E C C D 0 0
+2B 藤丘裕大 L S F F C F F F A B C C C C E 0 -2
+OF 藤原恭太 L P F F F F F B A B B C B C D 1 -2
+C 田村竜弘 R P B F F F F F A C E B C D D 1 0
+OF 石河慎吾 R S F F F F F C B C C C C C D 0 2
+C 植田将汰 R P D F F F F F B C D D E E D 0 0
+SS 金田優汰 L P F F F D C F C C D D D D D 0 -2
+1B 桜井ユウジ R P F D F D F F C C D E D C E 0 0
+SS 友杉篤揮 R S F F F F B F C C B D D B D 0 0
+C 橋下星哉 L S E F F F F D C B D E D E E 0 -2
+OF 黒田義伸 R S F F F F F C B B E F D E F 0 0
+OF 田中皐青 L S F F F F F D C C E F D E F 0 -1
+OF 愛人 R P F F F F F B B C D C D E D 0 0
+1B 立松由羽 L P E D F F F F C D D F D D E 0 -1
+OF アセベト R P F F F F F D B C E F D E D 0 0
+IF 松石信也 R S F F D D D F C B E F D E F 0 0
+C 岡村了輝 R P D F F F F F B D E F D E E 0 0
+IF 谷村剛志 L S F F D D D F C B E F D E F 0 -1
 投手
-P 種市篤希 R B+ 146 A B C B C B 0 over
-P ジャック R A+ 150 B D C B B B 0 over
-P 小島和也 L B+ 142 B A D C C A 0 over
-P 石川修太 R A+ 142 B C D C D C 0 over
-P 田中悠也 R B+ 146 B C C C C C 0 over
-P 中森駿介 R B+ 142 B C C C C C 0 over
-P 東妻雄輔 R B+ 142 B B B C C D 0 over
-P 横山陸斗 R B+ 148 B C B C B D 0 side
-P カステヨ L B 148 B D C C C D 0 over
-P 沢田啓佑 R B+ 146 B C D C C D 0 over
-P 鈴木翔太 L B+ 144 B B B B A D 0 over
-P 増田尚也 R C 146 B C D C C D 0 side
-P ローングー L A+ 148 C D C C C C 0 over
-P 菊池理玖 R B 142 B C C D D C 0 over
-P 西野勇二 R B+ 142 B B C C C B 0 over
-P 大野郁 R B+ 148 B C B C C D 0 over
-P 坂本光史郎 L B+ 146 A C D C D D 0 over
-P 広畑敦也 R A+ 146 C D D D D D 0 over
-P 唐川裕己 R A+ 140 C B D C C D 0 over
-P 八本明 R B+ 144 C C D C D D 0 over
-P 高野修汰 L B+ 138 A C C C C D 0 over
-P 太谷輝流 R B+ 146 B D D C D D 0 over
-P 本村勇人 R B 140 C C C C C C 0 over
-P 早板京 R B 140 B C D D D C 0 over
-P 川村悦人 R B+ 138 B D C D D C 0 over
-P 二条力真 R B 144 C C C D D D 0 over
-P 毛利山大 L B 142 B C C C C C 0 over
-P 石垣弱気 R A 150 C D C D D D 0 over
-P 桔川優斗 L B 130 D C D E D D side
-P 奥村頼人 L B 140 C C D D D D 18 side
-P 冨士隼斗 R B 146 D D D D D C 18 over
-P 田中大聖 R B 152 D E D D D D 18 over
-P 森遼大朗 R A 142 B C D C D C 18 over
-P 秋山正雲 L B 134 C C D D D C 18 over
-P 茨木佑太 R A 138 C D D D D C 18 side
+P 毛利海太 L B 142 B B C C D C 0 over
+P ジャクスン R A+ 150 B D B A B B 0 over
+P 廣池康士郎 R B 144 A C C C C D 0 over
+P 田中晴哉 R B+ 146 B D C B C C 0 over
+P 西野勇司 R B+ 142 B B C D D C 0 over
+P 八木彰 R B+ 144 C C C C C D 0 over
+P 高埜脩汰 L B+ 138 B C C C C C 0 over
+P 澤田圭祐 R B+ 146 B C C C C C 0 over
+P 鈴木昭太 L B+ 144 B B B A B D 0 over
+P 横山陸斗 Rs B+ 148 B B B D B D 0 side
+P 中森俊亮 R B+ 142 A B C C C C 0 over
+P 木村優斗 R B 140 C C B D C C 0 over
+P 増田直哉 R C 146 B C C C B D 0 over
+P 阪本光士郎 L B+ 146 A C C C C D 0 over
+P 河村説斗 R B+ 138 B C C C D C 0 over
+P 小埜郁 R B+ 148 B C B B C C 0 over
+P 種市篤輝 R B+ 146 A B B B D B 0 over
+P 石河柊太 R A+ 142 B C C C C C 0 over
+P 大谷輝竜 R B+ 146 B C D B D D 0 over
+P 宮嵜颯 L A+ 138 C C D C D C 0 over
+P 石垣元起 R A 150 C C C C D C 0 over
+P 奥村頼斗 Ls B 140 C C C C D D 0 side
+P パータク R B+ 150 B C C B C B 0 over
+P 米沢友斗 R B+ 148 B C C B D B 0 over
+P 前田侑太 L B 145 C D D C E C 0 over
+P 長屋竣太 R B 146 C C D C D C 0 over
+P 新城楓芽 R B 141 D E F E F D 0 over
+P J.ルケシー L B+ 145 B C C B C B 0 over
+P 坂井亮 R B 143 D E E D E C 0 over
+P 早坂響太 R B 144 D E E D E C 0 over
+P 富士隼人 R B 147 C D D C D D 0 over
+P 田中大星 R B 146 D D E C E D 0 over
+P 高階快秀 R B 144 C D D C D C 0 over
+P 秋山正雲太 L B 140 D D E D E C 0 over
+P 永島田輝人 R B 146 D E E C E D 0 over
 監督
 小村 三朗 1 2 1 2 1 -1 1 1 1 1
 -
 博多ホークッス ホークッス H 岡福ドーム
 野手
-SS 野邨勇 R P F D C C C F B B D B C C D 0 0
-DH 近東健介 L P F F F F F C B C S S B A B 1 1
-RF 柳田達 L S F F F F F B B B C A C B D 1 1
-LF 柳田悠紀 L P F F F F F B B C A S C B A 0 0
+SS 野邨勇 R P F D C C C F B B D D C C D 0 0
+DH 近東健介 L P F F F F F C B C S A B A B 1 1
+RF 柳田達 L S F F F F F B B B C D C B D 1 1
+LF 柳田悠紀 L P F F F F F B B C A A C B A 0 0
 1B 山河穂高 R P F C F F F F B E C A B D S -1 -1
-3B 栗原凌矢 L P E D F D F F A C C A C C A 1 1
-2B 牧田大成 L S F F B F F C B A D A B B E 1 1
-C 海野隆二 R P C F F F F F S D D C D D E 0 0
-CF 周藤佑京 L S F F F F F A B S B A C B D 1 1
-C 峰井博希 R P B F F F F F A D B B C C D -1 -1
-IF 河瀬晃 L S F D B C B F B C D B C B E 0 0
-1B 中邨晃 L S F B F F F F C D A B C B E 0 0
-SS 今村健太 R S F D C F A F A C C A B C D -1 -1
-C 谷原健太 L P C F F F F F A C D B C D D 0 0
-IF イイネ L P F F F D D D B D E D D D E 0 0
-IF 庄司雄大 L S F F C F B F B D E C D C E 0 0
-IF タウン R S F F B C F F B D D B D B D 0 0
-OF 緒方理公 L S F F F F F B B D E C D C E 0 0
-1B 井上智也 R P F D F D F F B D E C D D C 0 0
-OF 河村友斗 L S F F F F F C B D E C D D D 0 0
-OF 笹河吉康 L P F F F F F D B D E C C C D 0 0
-IF 広瀬隆太 R S F C B D F F B D E C D C D 0 0
-OF 穐広優人 L S F D F F F C C C D B D C D 0 0
-OF 真木智也 R P F D F F F B A C D B D D D 0 0
-IF 宇野真仁郎 R P F F F D C F C D E D D E E 0 0
-SS 岩見颯真 L P F D F D C F C C C C D D D 0 -2
-C 槙原巧太 L S D F F F F F B C D D D E E 0 -2
-2B 山下恭五 R S F F D D F F C C E D D E D 0 0
-OF 重待凱入 R S F F F F F C D A E C D E D 0 0
-OF 佐藤船大 R P F F F F F C C B E D D E D 0 0
-1B 酉尾歩真 L S F D D D F F C C D D D D E 0 -2
-C 森島稜太 R P E E F F F F C D E D D E D 0 0
-3B 中澤亘貴 R P F F F D D F C D E D D D D 0 0
-C 太友宗 R P E F F F F F B D E D D E D 0 0
-SS 広背結皇 R S F F F F C F C C E D D E E 0 0
+3B 栗原凌矢 L P E D F D F F A C C C C C A 1 1
+2B 牧田大成 L S F F B F F C B A D C B B E 1 1
+C 海野隆二 R P C F F F F F S D D D D D E 0 0
+CF 周藤佑京 L S F F F F F A B S B B C B D 1 1
+IF 河瀬晃 L S F D B C B F B C D D C B E 0 0
+SS 今村健太 R S F D C F A F A C C B B C D -1 -1
+C 谷原健太 L P C F F F F F A C D D C D D 0 0
+IF イイネ L P F F F D D D B D E E D D E 0 0
+IF 庄司雄大 L S F F C F B F B D E E D C E 0 0
+1B 井上智也 R P F D F D F F B D E E D D C 0 0
+OF 河村友斗 L S F F F F F C B D E E D D D 0 0
+OF 笹河吉康 L P F F F F F D B D E E C C D 0 0
+IF 広瀬隆太 R S F C B D F F B D E E D C D 0 0
+OF 真木智也 R P F D F F F B A C D D D D D 0 0
+IF 宇野真仁郎 R P F F F D C F C D E E D E E 0 0
+IF 上川端大悟 L S F F B C B F B C C C D D F 0 -1
+OF 藤森康純 L S F F F F F C B B E F D E F 0 -1
+IF 中川大芽 R S F F D D D F C C E F D E F 0 0
+OF 緒方理功 L S F F F F F C B A D E D E F 0 -1
+C 渡辺陸 L P C F F F F F B D D D D D E 0 -1
+C 石塚綜二郎 R P D D F F F F C D D E D D D 0 0
+1B 秋広優斗 L P F D F F F D C D D D D D D 0 -1
+IF ダウンス R P F F C D C F B C C D D D D 0 0
+OF 山本恵太 L P F F F F F D C C E E D D D 0 -1
+IF 西尾歩馬 L S F F D D D F C B E F D E F 0 -1
+IF 中沢恒貴 R P F D F D F F C D E F D E E 0 0
+C 盛島稜太 R P D F F F F F C D E F D E E 0 0
+C 藤田悠太朗 R P D F F F F F B D E F D E F 0 0
+1B 佐々太麟太朗 L P F D F F F F C E C E C D B 0 -1
+IF 高階隆慶 R P F D F D F F C D D E D D D 0 0
 投手
+P 森下雅仁 R A+ 144 C A B B B B 0 over
 P 上澤直之 R B+ 142 B C C C C B 0 over
 P 大開友久 L B+ 140 C B B B A B 0 over
-P スチュー R A+ 150 B D C C C C 0 over
 P 徐若煕 R B 150 B C D C D C 0 over
 P 大津亮輔 R B 144 B B C B B C 0 over
 P 杉本晴 L C 144 B B C B B C 0 over
 P 上茶屋大河 R B+ 140 B D C C B D 0 over
-P ヘルナドス L B 148 B D B B B D 0 over
-P 大江龍聖 L A+ 136 B C B B B D 0 over
 P 伊東優輔 R B+ 144 B C B C C D 0 over
 P 杉本裕樹 R B+ 150 A C B B B D 0 over
 P 杉川一樹 R B+ 150 A D B B B D 0 over
-P オズーナ R B+ 148 B C D C C D 0 over
 P 小山凌 R B 144 B C C C C C 0 over
 P 葛井皓哉 R B+ 146 A D B B B D 0 over
 P 箭田純 L A+ 138 B C D C C C 0 over
 P ネイモロ L B+ 146 A B A B A B 0 over
 P 太野稼頭央 L B 138 B C C C D D 0 over
-P 岩田俊介 R B+ 148 B B D C C D 0 over
 P 緒形崇斗 R B+ 150 B C D C D C 0 over
 P 津盛宥紀 R B+ 144 B C D C C D 0 side
 P 本村大成 L B 140 C D D D D C 0 over
 P 本村光 R A+ 142 C C C C C D 0 over
 P 箭田悠伍 L B+ 140 B B C C C C 0 over
 P 村下泰斗 R B+ 146 C C D C D C 0 over
-P 安徳駿 R B 144 C D D C D D 0 over
-P 仲村念弥 L B+ 138 C B C C B C 20 over
-P 西浜臣 R C 142 C A C C C B 20 over
-P 稲河竜太 R A 144 C C D C D C 18 over
-P 太竹風賀 R A 138 C D D D D C 20 over
-P 藤原太翔 R B 138 D E D D D C 18 over
-P 河口冬哉 R B 144 B C C C C D 20 over
-P 村由賢市 R C 140 C B C C C C 18 over
-P 長合河威展 L C 136 B B C C C D 18 side
-P 田止奏太 R B+ 144 C C D D D C 20 over
+P 鈴木泰星 R B+ 150 B C C B C B 0 over
+P 有馬伽玖 L B+ 146 B C D B D C 0 over
+P 渡辺和太 R B 146 C C D C D C 0 over
+P 猪俣駿大 R B 143 D E E D E C 0 over
+P 小坪碧斗 R B 142 D E F E F D 0 over
+P 深見一樹 R B 144 D E E D E D 0 over
+P 佐藤幻栄 R B 145 D E F D F D 0 over
+P スチュアート R B 152 B D C B D B 0 over
+P 岩崎峻司 R B 145 D D E D E D 0 over
+P 安徳隼 R B 144 D E E D E C 0 over
+P 沢柳亮太朗 R B 145 C D D C D D 0 over
+P 稲川竜太 R B+ 148 B C D B D C 0 over
+P 鈴木豪大 R B 145 C D D C D C 0 over
+P 相良雅人 R B 144 D D E D E C 0 over
 監督
-大久保 裕木 1 2 1 0 2 -1 2 2 2 2
+大久保 裕樹 1 2 1 0 2 -1 2 2 2 2
 -
 仙台イークリス イークリス E グレーンフィールド
 野手
 CF 右藤直樹 R P F F F F F B A A C B E D D 0 0
-RF 中鳥大輔 L P F F F F F C C A D C E D D 0 0
+RF 中鳥大輔 L P F F F F F C C A D E E D D 0 0
 DH ポイット R P F D F F F F C E C B B C A 0 0
 1B 浅森栄斗 R S F C F F F F B D B A C B A 1 1
-SS 宗森塁 L S F F F F B F B C C B C C E 0 0
-C 伊東光 R S B F F F F F B D D B D C D 0 0
-C 大田光 R S A F F F F F S D D B C B E 0 0
-2B 小深田大 L S F F A F F F B A C B C B F -1 -1
+SS 宗森塁 L S F F F F B F B C C E C C E 0 0
+DH テヘス R P F D F C F D C D D A C D B 0 0
+C 申斐拓也 R P A F F F F F A D C E D C D 0 0
+2B 小深田大 L S F F A F F F B A C C C B F -1 -1
 1B 鈴本大地 L P F C F C F D B D B B C C D 0 0
-OF 少郷裕哉 L P F F F F F B B B C A C C C 0 0
-3B 村森一輝 R S F F C C B F B B D B C C E 1 0
-2B 渡部佳明 L S F D D F F C B C C B C C E 0 0
-OF ゴンザー R P F F F F F D B C D B B D B -1 -1
-OF 田仲和基 B P F F F F F B A B D B C C E -1 -1
-2B 黒河史陽 L P F D C D F F C C E D D E D 0 0
-LF 武本敦貴 L P F F F F F B B B D B D D D 0 0
-1B 伊東裕季也 R P F D F D F D B C C B D C D 0 0
-OF マカズーカ R P F F F F F C C C B B B D C 0 0
-C 堀中謙伍 L S C F F F F F B C D C D D D 0 0
-SS 八江大樹 R P F F C D C F C C D D D E D 0 0
-OF 小林航大郎 R S F F F F F C B A D C D D E -1 -1
-C 案田悠馬 L P D F F F F F B C D C D D D 0 0
-C 岩原彪 R P C F F F F F B C D C D E D 0 0
-C 田仲貴也 L S C E F F F F B D D C D D D 0 0
-OF 古野創士 R P F F F F F D B C E D D E E 0 0
-SS 離海 R P F F F F C F A A E C E E D 0 0
-1B 青野石実 R P F D F D F F B D E D E E D 0 0
-OF 吉野翅 L P F F F F F D C D D D E E D 0 -2
-2B 陽白羽 L S F F C F C F B B D C E D D 0 -2
-2B 繁水晟 R S F F C D F F C C D D D D E 0 0
-C 大宋俊也 L P D F F F F F B D D D D D E 0 0
-OF 坂上翔哉 L P F F F F F C B B E C D D E 0 -2
-OF 前由金治 R P F F F F F C C C D D D E D 0 0
-SS 岸木佑哉 R S F F F F C F B D E D E E D 0 0
-1B 嶋原大川 L P E D F F F F C D E D E D E 0 -2
+OF 少郷裕哉 L P F F F F F B B B C D C C C 0 0
+3B 村森一輝 R S F F C C B F B B D D C C E 1 0
+2B 渡部佳明 L S F D D F F C B C C D C C E 0 0
+OF ゴンザー R P F F F F F D B C D C B D B -1 -1
+2B 黒河史陽 L P F D C D F F C C E E D E D 0 0
+LF 武本敦貴 L P F F F F F B B B D D D D D 0 0
+1B 伊東裕季也 R P F D F D F D B C C D D C D 0 0
+OF マカズーカ R P F F F F F C C C B C B D C 0 0
+C 堀中謙伍 L S C F F F F F B C D D D D D 0 0
+C 案田悠馬 L P D F F F F F B C D D D D D 0 0
+C 田仲貴也 L S C E F F F F B D D D D D D 0 0
+OF 古野創士 R P F F F F F D B C E E D E E 0 0
+1B N.ソート R P F C F F F F C E C A C C A 0 1
+C 渡部海斗 R P B F F F F F A D C E C C C 0 0
+IF 岡田啓五 L S F F B C B F B B C E C C D 0 -1
+C 萩原義樹 R P D F F F F F B D E F D E E 0 0
+IF 高義宏 R S F F D D D F C C E F D E F 0 0
+OF 辰巳涼助 L S F F F F F S A A C B B C D 0 -1
+IF 入江大輝 R P F D D D D F C C E E D E E 0 0
+IF 平良竜也 R S F F C D C F C B D E D E F 0 0
+OF 前田銀次 R P F F F F F D B C E F D E E 0 0
+C 石原彪斗 R P C F F F F F A D E D D E E 0 0
+IF 陽柏祥 L S F F D D D F C B E F D E F 0 -1
+IF 青野拓弥 R P F D F D F F C D E F D E E 0 0
+IF 繁永誠 R P F D C D F F C C D E D D D 0 0
+C 大栄利也 L P D F F F F F B D E F D E E 0 -1
 投手
 P 内田星龍 R B+ 146 C B B C B B 0 over
 P 疾川隆久 L A+ 140 B A B C C B 0 over
@@ -727,7 +726,6 @@ P 藤伊聖 L B+ 140 C B B C C C 0 over
 P 滝中瞭太 R A+ 140 D B C C B B 0 over
 P 箭田健太 R B+ 144 B C C D C C 0 over
 P ウレタ R B 152 C D C B C C 0 over
-P コントラバス R B 150 C D C C C C 0 over
 P 酉垣雅矢 R B+ 144 B C C C D D 0 over
 P 酉口直人 R A+ 146 B B B B D D 0 over
 P 鍛治屋蓮 R A+ 142 A C B B D D 0 over
@@ -735,145 +733,145 @@ P 鈴本翔天 L B 144 A B B B D D 0 over
 P 藤兵尚真 R A+ 148 A B B B D D 0 over
 P 崖孝之 R A+ 138 D B B B C C 0 over
 P 古射樹 L B 142 C C C B B B 0 over
-P 酒伊知史 R B+ 144 C B C C D D 0 over
 P 庄司康誠 R B+ 146 B C C D C C 0 over
-P 幸島航 L C 132 B B B C C C 0 over
-P 渡部翔太 R A+ 144 B C C C D D 0 over
-P 栄家豪 R A+ 144 C B B C D D 0 over
 P 津森崎大成 R A+ 144 B C C C D D 0 over
 P 秦勝利 L B 140 B C C C D D 0 over
-P 森優樹 L B 144 D C D D C C 0 over
 P 阪井陽翔 R B+ 140 C C D D C C 0 over
-P 日向直喜 R B+ 142 C C D D C C 0 over
 P 大打誠弥 R B+ 136 C D D D C C 0 over
-P 昆野龍太 R A+ 140 C C B C D D 0 over
-P 仲込陽斗 R C 142 B C D C C D 22 side
-P 荏原雅裕 R B 150 C D D C D D 22 over
-P 吉賀康成 L B 132 D D D D D C 18 over
-P 藤原聡太 R B 148 C D D D D C 18 over
-P 伊東太晟 L B 140 C D D D D C 18 side
-P 八谷瑠衣 R B 144 C D D D D C 18 side
-P 松田拓磨 R B 140 C C D D D C 18 over
-P 徳山二翔 L B 144 B C D C C C 20 side
-P 中澤匠真 R B 142 D E D D D D 18 over
+P 大江龍聖 L A+ 136 B C B B B D 0 over
+P 増田武尚 R B+ 144 B D D C D D 0 over
+P 樋口新太 R B 146 C C D C D C 0 over
+P 渡辺都斗 R B 142 D E F D F D 0 over
+P 宋家浩 R B+ 146 B C C B B D 0 over
+P 渡辺翔大 R B 146 B C C B C D 0 over
+P 今野龍大 R B 144 C C D C C D 0 over
+P 江原雅弘 R B 146 C D E C E D 0 over
+P 徳山一斗 L B 144 C D E C E C 0 over
+P 中込陽斗 R B 144 D D E D E D 0 over
+P 日当直樹 R B 145 D E E C E D 0 over
+P 宮森智司 R B 146 C D D C D D 0 over
+P 林優輝 L B 140 D D E D E D 0 over
+P 藤原聡太 R B+ 149 B C D B D C 0 over
+P 伊東樹 R B+ 147 B C C B C B 0 over
+P 伊東大成 L B 142 D E E D E C 0 over
+P 九谷琉 R B 144 D D E D E D 0 over
 監督
 三城 肇 -1 2 1 1 1 0 2 1 1 1
 -
 所沢ライオネルス ライオネルス L レイクサイドーム
 野手
-CF 桑田将志 R P F F F F F B B B C A B B D 0 0
-RF 西山愛也 L S F F F F F A C A D B D C D 0 0
-DH 渡辺聖弥 R S F F F C F C B C B A D B B 2 2
-1B ネビンズ R S F C F F F F B D C A C C B 2 2
-LF カナオ R P F F F F F B A C D B B B E 0 0
-3B 外崎修太 R S F F F C F B A B C A B C B -1 -1
-2B 滝沢夏央 L S F F C F F F A A D C C D F 0 0
+CF 桑田将志 R P F F F F F B B B C B B B D 0 0
+RF 西山愛也 L S F F F F F A C A D D D C D 0 0
+DH 渡辺聖弥 R S F F F C F C B C B E D B B 2 2
+1B ネビンズ R S F C F F F F B D C C C C B 2 2
+LF カナオ R P F F F F F B A C D C B B E 0 0
+3B 外崎修太 R S F F F C F B A B C B B C B -1 -1
+2B 滝沢夏央 L S F F C F F F A A D D C D F 0 0
 SS 源田宗亮 L S F F F F A F A A D B B B F 0 0
-C 古賀勇斗 R P A F F F F F S D D B D D C 0 0
-DH 林安果 L P F F F F F F B C D C C C D 0 0
-C 炭谷銀仁郎 R S A F F F F F A E D D D D F 0 0
-DH 中田剛也 R P F E F F F F D F B C E D A 0 0
-DH 栗田巧 L S F F F F F E C F A C D C D -1 -1
-OF 中田慶介 B P F F F F F D B B D B D D C 0 0
-3B 山村崇佳 L P F D F D F F B C D C D D D 1 1
-SS 小玉亮涼 R S F F F F C F B B D B D D C 0 0
-2B 石川一成 L P F F B F F F B C C A C D B 1 1
-OF 茶野敦政 L S F F F F F C B B C B D E C 0 0
-OF 葉谷川信也 R P F F F F F C B B D B D D C 0 0
-OF 吉川雄大 R P F F F F F C B B E C E D D 0 0
-3B ラミレーズ R S F D F F F D C D B B B D C 0 0
-1B 本田怜音 R P F D F D F F C E C D C E D 0 0
-OF 仲三川優太 L P F F F F F C B C D C D D D 0 0
-OF 吉潤一郎 R P F D F F F B B B D B D D D 1 1
-OF 蛭山拓哉 L P F F F F F C C C D B C C D 0 0
-C 牧野翔失 L P D F F F F F B C D C D D D 0 -2
-C 竜山暖 R P D F F F F F A D D D D D E 0 0
-2B 佐藤大陽 L S F F C F C F C C D D D D E 0 -2
-OF 明山峻 L S F F F F F C C C D D D E D 0 -2
-1B 河田悠真 L S F C C C C F B B E D D E E 0 -2
-1B 野村太木 R P D C C C F F B C C C D D D 0 0
-C 野由海入 R P C F F F F F A D D C E D D 0 -2
-2B 金子功次 L P F F C F C F B D D D D D E 0 -2
-OF 澤田遙斗 R S F F F F F D C C D D D D E 0 0
-SS 今丘石夢 R P F E F F D F C C E D D D D 0 0
+C 古賀勇斗 R P A F F F F F S D D E D D C 0 0
+C 炭谷銀仁郎 R S A F F F F F A E D A D D F 0 0
+DH 中田剛也 R P F E F F F F D F B A E D A 0 0
+OF 中田慶介 B P F F F F F D B B D E D D C 0 0
+SS 小玉亮涼 R S F F F F C F B B D E D D C 0 0
+2B 石川一成 L P F F B F F F B C C B C D B 1 1
+OF 葉谷川信也 R P F F F F F C B B D E D D C 0 0
+3B ラミレーズ R S F D F F F D C D B C B D C 0 0
+1B 本田怜音 R P F D F D F F C E C E C E D 0 0
+OF 仲三川優太 L P F F F F F C B C D E D D D 0 0
+OF 吉潤一郎 R P F D F F F B B B D D D D D 1 1
+OF 蛭山拓哉 L P F F F F F C C C D D C C D 0 0
+OF L.ヘルミグ L P F F F F F D C D E F D E C 0 -1
+C 田中涼 R P D F F F F F B D E F D E E 0 0
+OF 中津大河 L S F F F F F C B B E F D E F 0 -1
+3B 佐藤龍星 R P F D F C F F B D C C D D D 0 0
+C 牧野翔也 L P C F F F F F B D E E D E E 0 -1
+C 柘植世奈 R S C F F F F F B D D C D E F 0 0
+1B 野村大輝 R P F D F D F F C D D D D D D 0 0
+IF 元山飛勇 L S F F C D C F B C D C D E F 0 -1
+SS 斎藤大斗 R S F F D D D F C B E F D E F 0 0
+OF 古川雄太 R P F F F F F D B C E F D E E 0 0
+C 龍山暖太 R P D F F F F F B D E F D E F 0 0
+C 小嶋大河 L P B F F F F F A D C E C C C 0 -1
+OF 秋山駿 L S F F F F F C B B D E D D E 0 -1
+IF 横田蒼太 L S F F D D D F C B E F D E F 0 -1
+IF 川田悠真 L S F F C D C F C B D E D E F 0 -1
 投手
 P 隅田知一 L A+ 146 B B C B B B 0 over
-P 高橋光正 R A+ 146 B C C C C B 0 over
 P 武内夏輝 L A+ 142 B B D C D B 0 over
-P 平良快馬 R C 150 B C B B B C 0 over
 P 渡辺勇太朗 R B+ 144 C C B B B C 0 over
 P 与座海人 R C 128 C B B C B C 0 under
 P 松本康 R A+ 146 C B C C C C 0 over
 P 羽田慎之介 L B 150 B C D C D D 0 over
 P ウィゲーター R B 152 B C B B B D 0 over
-P ラミレーズ R A 148 C B B C C D 0 over
 P 山田陽飛 R B 138 B B B B C D 0 over
 P 貝野央 R B+ 152 B D C B C D 0 over
-P 平山美夏人 R B+ 140 C D C C C C 0 over
-P 中田祐太 R B+ 142 C C D C C C 0 over
 P 筒井信也 L B 140 D C C C D C 0 over
 P 富田泰志 R B+ 142 D C D C C D 0 over
 P 右藤隼輔 L B 144 B C D C A D 0 over
 P タカバシ R B 144 C D C C C C 0 over
-P ワイヤン R A+ 140 B C C C C C 0 over
 P 栗田将矢 R B+ 138 D C D D D C 0 over
 P 下田大河 R B+ 142 D C C C C C 0 over
 P 杉川遙希 L B 138 D C D D D C 0 over
 P 盛田晴風 R B 140 D C D D D C 0 over
-P 井川亮太 R D 138 C D D D D D 0 over
 P 守生聖真 R B 142 D C D C D C 0 over
 P 笹原響 R B 140 D C D D D C 0 over
-P 糸河亮大 R D 138 C D C D D D 20 side
-P 守生聖真 R B 142 C D D C D C 18 over
-P 黒本優大 R B+ 142 C D D D C D 22 over
-P 浜谷将太 L A+ 140 C D D D D C 20 over
-P 富士太和 L B 136 B C D D C C 18 side
-P 佐東爽々 L B 140 C D D D D C 18 side
-P 林脇涼介 R A+ 140 B C C C C D 20 over
-P 高梁令 R C 132 D C C B B C 20 under
-P 正本祐馬 R A 146 D E E D E C 18 over
+P 津本淳哉 R A+ 138 C B C C C C 0 over
+P 川尻啓斗 R B+ 148 B C C B D B 0 over
+P 柿本晟也 R B+ 146 B C D C D C 0 over
+P 沢山優助 L B 145 C C D C D C 0 over
+P 青山美夏斗 R B 144 C C D C D C 0 over
+P 中村祐大 R B 142 C C D C C D 0 over
+P 黒木優大 R B 146 C D D C D D 0 over
+P 宮沢太成 R B 146 D E E C E D 0 over
+P 浜屋将太 L B 140 D D D D D C 0 over
+P 三浦大樹 R B 143 D D E D E D 0 over
+P E.ロペズ R B 150 C D D B D D 0 over
+P 佐々太健 L B 142 C D D C D D 0 over
+P 大曲練 R B 146 D E E C E D 0 over
+P 岩城颯太 L B+ 147 B C D B D D 0 over
+P 堀越啓大 R B 150 C E E B E D 0 over
+P 上間永遠太 R B 142 C D D D D C 0 over
 監督
 西村 文也 -1 2 2 1 1 0 2 1 2 2
 -
 北広島ファイトーズ ファイトーズ F ノースドーム
 野手
-LF 水本瞬 R P F F F F F C B B A A C A E 1 1
-SS 水野達也 L P F F C F B F B B D B D C D 1 1
+LF 水本瞬 R P F F F F F C B B A E C A E 1 1
+SS 水野達也 L P F F C F B F B B D E D C D 1 1
 DH レイゲス R S F C F F F D C E C B B D A 1 1
-1B 郡山裕也 R S D D F D F D B D C A C B B 2 2
-3B 清本幸太郎 L P F C F D F F C D C B C C B 1 1
-RF 万田中正 R P F F F F F A S B D A A D A -1 -1
-CF 五十嵐亮汰 L S F F F F F B B A C B D C E 0 0
+1B 郡山裕也 R S D D F D F D B D C D C B B 2 2
+3B 清本幸太郎 L P F C F D F F C D C C C C B 1 1
+RF 万田中正 R P F F F F F A S B D D A D A -1 -1
+CF 五十嵐亮汰 L S F F F F F B B A C D D C E 0 0
 C 田村裕涼 L S B F F F F D S B C A D C B 0 0
-2B 奈良大己 R S F F B C C F B B E B C B D 0 0
-SS 山川秀 R S F F B F B F B C C C D C E 0 0
-OF 矢島宏太 L P F F F F F C B B C B D C C 0 0
-3B 野本佑希 R P F C C F F D B C C B B C C 0 0
-C マルティ R P C C F F F F A D B A B C B 0 0
-OF 浅本大基 L P F F F F F C B B D B C C C 0 0
+2B 奈良大己 R S F F B C C F B B E E C B D 0 0
+SS 山川秀 R S F F B F B F B C C E D C E 0 0
+OF 矢島宏太 L P F F F F F C B B C E D C C 0 0
+3B 野本佑希 R P F C C F F D B C C C B C C 0 0
+C マルティ R P C C F F F F A D B D B C B 0 0
+OF 浅本大基 L P F F F F F C B B D C C C C 0 0
 OF 田遥輝 L P F F F F F B C B C B C C D 0 0
-IF ストーブ R P F F D D D F B C E B B B D 0 0
-OF 令川優馬 R P F F F F F D C D E C C E B 0 0
-2B 加藤豪勝 L S F D C F F F D D C C D D D 0 0
-C 伐見寅威 R S C F F F F F C E D D D D D 0 0
-SS 中鳥卓也 L S F F C F B F C B C D C E F -1 -1
-SS 細川陵平 L S F F D F C D C B D D D E E 0 0
-OF 氷谷瞬 R P F F F F F C C B C A D C A 1 0
-C 追藤勇也 R P D F F F F F C E D D D E D 0 0
-C 吉川裕大 L S D E F F F F C D D D C E C 0 0
-OF 汀越大賀 R P F F F F F A A A F D C F F 0 0
-2B 上河畑大五 L S F F B F C F B B D C C C E 0 -2
-1B 有園直樹 R P F D F D F F B C D C D D D 0 0
-OF 宮咲一木 R P F F F F F C B B D C D D D 0 0
-C 梅森優輝 R S D F F F F F B C D C D D D 0 0
-C 吉田賢五 R P D D F F F D B D D C D E C 0 0
-SS 半田南土 L S F F F F C F B C D C D C E 0 -2
-C 藤林海都 L P D D F F F D C C D D D E E 0 -2
-OF 藤田太青 L P F F F F F D C D E D D E D 0 -2
-1B 浜田奉希 R P F D F F D D C D E D E E D 0 0
-SS 常合石輝 R P F F F F D F C C E D E E D 0 0
+IF ストーブ R P F F D D D F B C E D B B D 0 0
+OF 令川優馬 R P F F F F F D C D E D C E B 0 0
+SS 細川陵平 L S F F D F C D C B D E D E E 0 0
+OF 氷谷瞬 R P F F F F F C C B C E D C A 1 0
+C 追藤勇也 R P D F F F F F C E D E D E D 0 0
+C 郡拓矢 R S C D D D F D B C D D D E E 0 0
+OF 牟礼翔太 R P F F F F F C B B D E D D C 0 0
+OF 宮崎一輝 R P F F F F F C B B E E D E E 0 0
+1B 明瀬諒助 R P F D F F F F C D E F D E D 0 0
+3B 坂口楽 L P F D F D F F C D E E D E D 0 -1
+3B 有園直輝 R P F D F D F F C D E E D E D 0 0
+C 梅林優樹 R P D F F F F F B D E E D E E 0 0
+C 吉田賢五 R P D D F F F F C D D E D D E 0 0
+IF 柴田獅斗 L P F D F D F F C C E F D E E 0 -1
+IF 浜田泰樹 R S F F D D D F C C E F D E F 0 0
+OF エドポロケン R P F F F F F C B B D E C D B 0 0
+SS 大塚瑠安 L S F F C D C F B B D E D E F 0 -1
+IF 半田南斗 L S F F D D D F C C E F D E F 0 -1
+C 藤森海人 L S D F F F F F B D E F D E F 0 -1
+C 清水優真 R P C F F F F F A D D C D E E 0 0
 投手
-P 伊藤大洋 R B+ 144 A B B B B A 0 over
 P 北本亘基 R A+ 146 A B A B A B 0 over
 P 有村航平 R B+ 146 B C C B C A 0 over
 P 加藤貴大 L B+ 134 C A B B B A 0 over
@@ -894,20 +892,20 @@ P 堀端輝 L C 145 B D D C C D 0 over
 P 金村尚美 R B+ 152 A B B B B B 0 over
 P 根本悠風 L B 148 B D D C C C 0 over
 P 畔柳享丞 R A 155 C D E B D C 0 over
-P 北浦竜二 L A 151 C D C C D D 0 over
-P マーフイー R B 156 C E D A D D 0 over
-P サバラ R A 161 D F E S E D 0 over
 P 山本拓美 R B 151 C C C C C D 0 over
 P 齊藤響介 R B 151 B D D C D D 0 over
-P 芝田獅士 R A 140 C C C D C C 18 over
-P 藤太流生 L A 142 C D C D D C 18 over
-P 浅利大問 R B 146 C D C D D D 20 over
-P 清水大輝 R A 140 C D D D D C 18 over
-P 大河慈英 R B 146 C C D C D D 20 over
-P 松岡光希 R B 138 D D D C D C 18 side
-P 宮内秋輝 R B 144 C C C D D D 20 side
-P 根木悠風 L B+ 138 B E D C D C 22 side
-P 安齋叶翔 R B 142 C C C D D C 20 side
+P A.レイニィ R B+ 152 B C C C C D 0 over
+P 太竹風雅 R B 144 C D D C D C 0 over
+P 葉谷川威展 L B 142 C C D C D D 0 over
+P 菰田陽星 R B+ 149 B D D B D C 0 over DUAL:B:P:D:C:C:D:E:C:F:D:F:D:F:F:F:F:B:0:0
+P 末吉良承 L B 145 C D D C E C 0 over
+P 加藤宇斗 R B 144 D D E D E C 0 over
+P 岡本翔人 R B 141 D E F E F D 0 over
+P 松浦慶人 L B 144 C D D C D C 0 over
+P 細野晴樹 L B 148 C D E B E C 0 over
+P 柳川大成 R B 148 B D D B D D 0 over
+P 孫易雷 R B 147 C D E C E C 0 over
+P 大川慈栄 R B+ 150 B C D B D D 0 over
+P 浅利太斗 R B 146 C D D C D C 0 over
 監督
-新城 強氏 0 -1 2 2 2 1 1 1 1 1
--
+新城 剛氏 0 -1 2 2 2 1 1 1 1 1
